@@ -38,15 +38,15 @@ Als laatste vertelde ze nog wat over de ns app. In de ns app zijn de knoppen ove
 
 ### To do
 - [ ] De screen reader geen “leeg” meer laten lezen. 
-Img tags gebruiken voor smileys met goede alt teksten.
-Keuze maken tussen felle kleuren of zwart wit. 
-Kopjes en teksten laten beginnen met wat het echt is bijvoorbeeld in de weekplanning vrijdag 1 mei in plaats van 1 mei.
-Gebruik maken van focus en deze goed stijlen in css.
-Structuur van de jaarplanning zo laten gaan: jaar - maand - week - dag.
-In de jaarplanning aan het begin van de maand de standaard trainingsdagen aangeven (en afwijkende trainingsdagen) .
-Teksten kort en bondig waar nodig. 
-Heroverwegen om link naar content op dezelfde pagina te gebruiken. 
-Met javascript “dynamische” persoonlijke content toepassen door verwisselende smileys en motiverende berichten. 
-Doet ctrl home iets op mijn website?
-Weeknummers bij de weken zetten (als allerlaatste) 
-Knoppen voor op de mobiel over de hele breedte laten lopen.
+- [ ] Img tags gebruiken voor smileys met goede alt teksten.
+- [ ] Keuze maken tussen felle kleuren of zwart wit. 
+- [ ] Kopjes en teksten laten beginnen met wat het echt is bijvoorbeeld in de weekplanning vrijdag 1 mei in plaats van 1 mei.
+- [ ] Gebruik maken van focus en deze goed stijlen in css.
+- [ ] Structuur van de jaarplanning zo laten gaan: jaar - maand - week - dag.
+- [ ] In de jaarplanning aan het begin van de maand de standaard trainingsdagen aangeven (en afwijkende trainingsdagen) .
+- [ ] Teksten kort en bondig waar nodig. 
+- [ ] Heroverwegen om link naar content op dezelfde pagina te gebruiken. 
+- [ ] Met javascript “dynamische” persoonlijke content toepassen door verwisselende smileys en motiverende berichten. 
+- [ ] Doet ctrl home iets op mijn website?
+- [ ] Weeknummers bij de weken zetten (als allerlaatste) 
+- [ ] Knoppen voor op de mobiel over de hele breedte laten lopen.
