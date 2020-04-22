@@ -9,3 +9,12 @@
 
 ### Gedachte dump
 Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien ook niet weten of het een link is of dat het een begin is van een nieuw stuk tekst.
+
+
+### vragen voor het testen
+- Een vriendin wilt 20 mei met je afspreken en je zou graag willen weten of je die dag wel kan. 
+- Je zou graag willen weten wanneer je eerste wedstrijd is van deze week. 
+
+- is de focus fijn?
+- kan je de kleuren herkennen?
+- mis je in de jaar planning nog de dagen voor een datum?
