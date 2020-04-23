@@ -1,4 +1,4 @@
-# Tweede user test met Larissa - bevindingen 
+## Tweede user test met Larissa - bevindingen 
 
 ### Bevindingen uit mijn eigen test
 Voordat we gingen testen had ik een opdracht bedacht zodat zij op een wat natuurlijkere manier de site kon testen. Ik wilde eigenlijk meerdere vragen bedenken maar had nog niet ontzettend veel verschillende content op de site staan dus hield ik het bij deze vraag: Je zou graag de planning willen weten voor deze vrijdag. Zoek dit op de website op. Dit ging heel goed. Ze had het al snel gevonden doordat ze gebruik maakte van de headers die ik had gemaakt. Elke dag van de week had ik in een <h> geplaatst waardoor ze veel content kon skippen en snel bij vrijdag was. Dat vond ze heel fijn!
