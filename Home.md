@@ -1,10 +1,15 @@
 Welcome to the web-design-1920 wiki!
 
 ### Documentatie over het testen en itereren
+#### User scenario
 - [User scenario](https://github.com/ManoukK/web-design-1920/wiki/User-Scenario-van-Larissa)
+
+#### Bevindingen uit het testen
 - [Bevindingen test 1](https://github.com/ManoukK/web-design-1920/wiki/User-test-week-1)
 - [Bevindingen test 2](https://github.com/ManoukK/web-design-1920/wiki/User-test-week-2)
 - [Bevindingen test 3](https://github.com/ManoukK/web-design-1920/wiki/User-test-week-3)
+
+#### Iteraties op het testen
 - [Iteraties van test 2 naar test 3](https://github.com/ManoukK/web-design-1920/wiki/Iteratie-van-test-2-naar-test-3)
 - [Iteraties van test 3]()
 
