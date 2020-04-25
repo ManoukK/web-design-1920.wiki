@@ -18,3 +18,8 @@ Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien 
 - is de focus fijn?
 - kan je de kleuren herkennen?
 - mis je in de jaar planning nog de dagen voor een datum?
+
+### nog te lezen 
+- artikel 4: https://usabilla.com/blog/how-user-scenarios-help-to-improve-your-ux/
+- artikel 5: https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php
+- artikel 6: https://alistapart.com/article/designing-for-interaction-modes/
