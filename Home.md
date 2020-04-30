@@ -17,4 +17,6 @@ Welcome to the web-design-1920 wiki!
 - [Artikel 1: Exclusive design](https://github.com/ManoukK/web-design-1920/wiki/Artikel-1:-Exclusive-Design)
 - [Artikel 2: Design for both needs and wants](https://github.com/ManoukK/web-design-1920/wiki/Artikel-2:-Design-for-both-needs-and-wants)
 - [Artikel 3: 10 usability lessons from Steve Kurk](https://github.com/ManoukK/web-design-1920/wiki/Artikel-3:-10-usability-lessons-from-Steve-Kurk)
+- [Artikel 4: How user scenarios help to improve your UX](https://github.com/ManoukK/web-design-1920/wiki/Artikel-4:-How-user-scenarios-help-to-improve-your-UX)
+
 
