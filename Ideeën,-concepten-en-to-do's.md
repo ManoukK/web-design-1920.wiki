@@ -30,3 +30,11 @@ nog te doen:
 - readme afmaken
 - schrijven over de 4 principes
 - iteratie afschrijven
+
+
+### positieve berichten per dag voor Larissa
+- Zet hem op vandaag
+- You go girl
+- Vandaag is het een mooie dag om goud te scoren
+- Fiets naar goud
+- Je kan dit
