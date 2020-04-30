@@ -23,3 +23,12 @@ Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien 
 - artikel 4: https://usabilla.com/blog/how-user-scenarios-help-to-improve-your-ux/
 - artikel 5: https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php
 - artikel 6: https://alistapart.com/article/designing-for-interaction-modes/
+
+
+nog te doen:
+- artikelen lezen
+- artikelen overschrijven + in wiki
+- add nonsense
+- readme afmaken
+- schrijven over de 4 principes
+- iteratie afschrijven
