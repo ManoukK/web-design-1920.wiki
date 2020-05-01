@@ -21,7 +21,6 @@ Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien 
 
 
 ### nog te doen:
-- add nonsense
 - readme afmaken
 - schrijven over de 4 principes
-- iteratie afschrijven
+
