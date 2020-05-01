@@ -20,7 +20,7 @@ Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien 
 - mis je in de jaar planning nog de dagen voor een datum?
 
 
-nog te doen:
+### nog te doen:
 - add nonsense
 - readme afmaken
 - schrijven over de 4 principes
