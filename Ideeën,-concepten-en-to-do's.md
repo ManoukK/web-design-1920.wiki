@@ -19,22 +19,9 @@ Is semantische html wel fijn voor haar om te gebruiken? Zonder zou ze misschien 
 - kan je de kleuren herkennen?
 - mis je in de jaar planning nog de dagen voor een datum?
 
-### nog te lezen 
-- artikel 5: https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php
-- artikel 6: https://alistapart.com/article/designing-for-interaction-modes/
 
 nog te doen:
-- artikelen lezen
-- artikelen overschrijven + in wiki
 - add nonsense
 - readme afmaken
 - schrijven over de 4 principes
 - iteratie afschrijven
-
-
-### positieve berichten per dag voor Larissa
-- Zet hem op vandaag
-- You go girl
-- Vandaag is het een mooie dag om goud te scoren
-- Fiets naar goud
-- Je kan dit
