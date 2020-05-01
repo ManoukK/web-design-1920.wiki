@@ -96,5 +96,11 @@ Toen ben ik begonnen met geluidjes typen voordat ik een “liedje” kon maken. 
 
 Ik kan niet echt zeggen dat ik nu een heel mooi liedje heb gemaakt voor de screen reader maar het was heel heel grappig om te doen. En omdat ik zo bezig was met de uitspraak van de screen reader merkte ik dingen op die ik anders niet door had gehad. 
 
+De hoofdpagina ziet er nu zo uit met een giechel en random motivatie quote wat meer een soort scene is:
+
+![Schermafbeelding 2020-05-01 om 15 14 17](https://user-images.githubusercontent.com/45541885/80807833-761ed280-8bbe-11ea-8652-642af51ae34b.png)
+
 ### Emoji's
 Omdat Larissa die emoji's toch wel heel leuk vond heb ik ze er wel in gelaten maar alleen bij de weekplanning. Voor elke soort dag (wedstrijd, training, reisdag of niks die dag) wil ik een ander soort emoji tonen in de titel. Dit zet ik helemaal als laatste en als ze die niet wilt horen kan ze het gewoon skippen. Ik vond dat ik de emoji's niet geheel kon bannen van de website. Ik vond ze bij Larissa passen en ze moest er om lachen toen ze die op de website tegen kwam. 
+
+![Schermafbeelding 2020-05-01 om 15 15 45](https://user-images.githubusercontent.com/45541885/80807918-a8c8cb00-8bbe-11ea-9910-255d635c113e.png)
