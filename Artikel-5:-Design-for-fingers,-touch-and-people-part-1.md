@@ -29,10 +29,10 @@ Tijdens de duim alle kanten op kan bewegen blijft het scherm plat waardoor je op
 Hier zijn een aantal bevinden over hoe mensen hun mobiel vasthouden en gebruiken:
 Mensen houden hun mobiel op verschillende manieren vast. Dit hangt af van hun mobiel, behoeftes en hun context. 
 Mensen switchen van houding zonder het zelf door te hebben. 
-75% van de mensen gebruikt alleen zijn duim. 
-Iets minder dan 50% houd zijn mobiel met 1 hand vast. 
-36% van de mensen houd hun mobiel met twee handen vast om op deze manier beter bij alle knoppen te kunnen komen. 
-10% van de mensen houd hun mobiel met 1 hand vast en met de ander navigeren ze.
+- 75% van de mensen gebruikt alleen zijn duim. 
+- Iets minder dan 50% houd zijn mobiel met 1 hand vast. 
+- 36% van de mensen houd hun mobiel met twee handen vast om op deze manier beter bij alle knoppen te kunnen komen. 
+- 10% van de mensen houd hun mobiel met 1 hand vast en met de ander navigeren ze.
 
 Mensen lezen content het best als het in het midden van het scherm staat. Zo scrollen ze de content dan ook vaak naar het midden toe. In het midden kunnen knoppen dan ook kleiner zijn (7 mm) dan als ze langs de randen staan (12 mm). 
 
