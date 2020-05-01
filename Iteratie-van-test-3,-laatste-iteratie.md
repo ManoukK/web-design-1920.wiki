@@ -96,3 +96,5 @@ Toen ben ik begonnen met geluidjes typen voordat ik een “liedje” kon maken. 
 
 Ik kan niet echt zeggen dat ik nu een heel mooi liedje heb gemaakt voor de screen reader maar het was heel heel grappig om te doen. En omdat ik zo bezig was met de uitspraak van de screen reader merkte ik dingen op die ik anders niet door had gehad. 
 
+### Emoji's
+Omdat Larissa die emoji's toch wel heel leuk vond heb ik ze er wel in gelaten maar alleen bij de weekplanning. Voor elke soort dag (wedstrijd, training, reisdag of niks die dag) wil ik een ander soort emoji tonen in de titel. Dit zet ik helemaal als laatste en als ze die niet wilt horen kan ze het gewoon skippen. Ik vond dat ik de emoji's niet geheel kon bannen van de website. Ik vond ze bij Larissa passen en ze moest er om lachen toen ze die op de website tegen kwam. 
