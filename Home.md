@@ -11,7 +11,7 @@ Welcome to the web-design-1920 wiki!
 
 #### Iteraties op het testen
 - [Iteraties van test 2 naar test 3](https://github.com/ManoukK/web-design-1920/wiki/Iteratie-van-test-2-naar-test-3)
-- [Iteraties van test 3]()
+- [Iteraties van test 3](https://github.com/ManoukK/web-design-1920/wiki/Iteratie-van-test-3,-laatste-iteratie)
 
 ### Artikelen 
 - [Artikel 1: Exclusive design](https://github.com/ManoukK/web-design-1920/wiki/Artikel-1:-Exclusive-Design)
