@@ -22,6 +22,11 @@ Ik wilde nog wat meer experimenteren met de screen reader en zijn emotieloosheid
 Eerst begon ik met het proberen om de screen reader te laten lachen want dat deed een van mijn emoji’s die ik gebruikte ook.
 
 ``` html
+<p>hahaha</p>
+<p>hehehe</p>
+<p>hihihi</p>
+<p>wahahaha</p>
+<p>wahwahwaha</p>
 <p>haiajhaiajhaiajhaia</p>
 <p>ghiejghiejghieh</p>
 <p>jeeijjeeijeeij</p>
